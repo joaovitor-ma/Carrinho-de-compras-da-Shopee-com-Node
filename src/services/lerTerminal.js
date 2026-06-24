@@ -25,7 +25,6 @@ function adicionarItem() {
                     parseInt(quantidade)
                 );
 
-                console.log("Produto adicionado com sucesso!");
                 iniciarProjeto();
             });
         });
@@ -36,7 +35,6 @@ function adicionarItem() {
 function removerItem() {
     rl.question("Insira o ID do produto que deseja remover: ", (id) => {
         removerItemPorId(parseInt(id));
-        console.log("Item removido do carrinho com sucesso!");
 
         iniciarProjeto();
     })
